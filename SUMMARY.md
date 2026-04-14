@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Bem-vindo ao PipeZap](README.md)
+* [Guia Rápido — 5 minutos](guia-rapido.md)
 * [Primeiros Passos](primeiros-passos.md)
 * [Guia do Vendedor](guia-do-vendedor.md)
 * [Guia do Gestor](guia-do-gestor.md)
