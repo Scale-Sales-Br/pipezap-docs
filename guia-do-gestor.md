@@ -89,6 +89,5 @@ Avaliação individual de cada vendedor:
 
 ### Assinatura
 
-- Status do plano (Trial, Solo, Equipe)
-- Dias restantes do trial
+- Status do plano (Solo, Equipe)
 - Gerenciar assinatura

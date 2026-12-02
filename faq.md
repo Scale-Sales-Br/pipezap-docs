@@ -46,7 +46,7 @@ Sim. Instale a extensão em cada Chrome e faça login com a mesma conta.
 
 ## Planos
 
-**O que acontece quando o trial acaba?**
+**O que acontece se eu ficar sem assinatura?**
 
 Sua conta é pausada. Seus dados são mantidos por 90 dias. Ao assinar um plano, tudo volta ao normal.
 

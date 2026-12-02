@@ -1,10 +1,9 @@
 # Planos e Assinatura
 
-## Trial Gratuito
+## Como Começa
 
-- **15 dias grátis** — sem cartão de crédito
-- Acesso completo a todas as funcionalidades
-- Ao final do trial, escolha um plano ou a conta é pausada
+- Crie a conta e configure seu negócio
+- Ative a assinatura: a SophIA começa a trabalhar quando você ativa
 
 ## Planos
 
